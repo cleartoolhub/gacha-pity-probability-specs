@@ -1,0 +1,295 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "gacha-pity-probability-mechanics",
+  "generatedAt": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "maintainer": "ClearToolHub",
+  "sourceWorkbench": "https://gacha.cleartoolhub.com",
+  "attribution": "Compiled from official in-game disclosed probability notices and verified community empirical soft-pity curve analyses.",
+  "recordCount": 6,
+  "records": [
+    {
+      "id": "genshin",
+      "name": "Genshin Impact",
+      "developer": "HoYoverse",
+      "currencyName": "Primogems",
+      "ticketName": "Intertwined Fate",
+      "pullCost": 160,
+      "copyLabelPrefix": "C",
+      "characterBanner": {
+        "baseRate": 0.006,
+        "softPityStart": 74,
+        "softPitySlope": 0.06,
+        "softPityCurve": null,
+        "hardPity": 90,
+        "featuredRate": 0.5,
+        "featuredSingleRate": null,
+        "carriesPityAcrossBanners": true,
+        "sparkMode": "none",
+        "sparkPity": null,
+        "hasCapturingRadiance": true,
+        "radianceRule": {
+          "enabled": true,
+          "effectiveRateUp": 0.55,
+          "maxConsecutiveLosses": 2,
+          "triggerChanceByLossStreak": {
+            "0": 0,
+            "1": 0,
+            "2": 0.05,
+            "3": 1
+          },
+          "description": "Genshin 5.0+ Capturing Radiance counter (0..3, baseline 1). Counter increments on 50/50 loss, decrements on win, grants 100% Capturing Radiance at counter 3 (after 2 consecutive losses from baseline), yielding ~55.0% effective featured rate."
+        },
+        "cashbackRate": 0.1,
+        "cashbackCurrencyName": "Masterless Starglitter",
+        "wavebandExchange": null
+      },
+      "secondaryBanner": {
+        "bannerLabel": "Epitome Invocation (1 Fate Point)",
+        "baseRate": 0.007,
+        "softPityStart": 63,
+        "softPitySlope": 0.07,
+        "softPityCurve": null,
+        "hardPity": 80,
+        "featuredRate": 0.375,
+        "maxFatePoints": 1,
+        "guaranteedNoFiftyFifty": false,
+        "sparkMode": "none",
+        "sparkPity": null,
+        "carriesPityAcrossBanners": true
+      }
+    },
+    {
+      "id": "hsr",
+      "name": "Honkai: Star Rail",
+      "developer": "HoYoverse",
+      "currencyName": "Stellar Jade",
+      "ticketName": "Star Rail Special Pass",
+      "pullCost": 160,
+      "copyLabelPrefix": "E",
+      "characterBanner": {
+        "baseRate": 0.006,
+        "softPityStart": 74,
+        "softPitySlope": 0.06,
+        "softPityCurve": null,
+        "hardPity": 90,
+        "featuredRate": 0.5,
+        "featuredSingleRate": null,
+        "carriesPityAcrossBanners": true,
+        "sparkMode": "none",
+        "sparkPity": null,
+        "hasCapturingRadiance": false,
+        "radianceRule": null,
+        "cashbackRate": 0.095,
+        "cashbackCurrencyName": "Undying Starlight",
+        "wavebandExchange": null
+      },
+      "secondaryBanner": {
+        "bannerLabel": "Brilliant Fixation Light Cone Warp (75/25)",
+        "baseRate": 0.008,
+        "softPityStart": 66,
+        "softPitySlope": 0.07,
+        "softPityCurve": null,
+        "hardPity": 80,
+        "featuredRate": 0.75,
+        "maxFatePoints": null,
+        "guaranteedNoFiftyFifty": false,
+        "sparkMode": "none",
+        "sparkPity": null,
+        "carriesPityAcrossBanners": true
+      }
+    },
+    {
+      "id": "zzz",
+      "name": "Zenless Zone Zero",
+      "developer": "HoYoverse",
+      "currencyName": "Polychrome",
+      "ticketName": "Encrypted Master Tape",
+      "pullCost": 160,
+      "copyLabelPrefix": "M",
+      "characterBanner": {
+        "baseRate": 0.006,
+        "softPityStart": 74,
+        "softPitySlope": 0.06,
+        "softPityCurve": null,
+        "hardPity": 90,
+        "featuredRate": 0.5,
+        "featuredSingleRate": null,
+        "carriesPityAcrossBanners": true,
+        "sparkMode": "none",
+        "sparkPity": null,
+        "hasCapturingRadiance": false,
+        "radianceRule": null,
+        "cashbackRate": 0.095,
+        "cashbackCurrencyName": "Residual Signal",
+        "wavebandExchange": null
+      },
+      "secondaryBanner": {
+        "bannerLabel": "W-Engine Channel (75/25)",
+        "baseRate": 0.01,
+        "softPityStart": 65,
+        "softPitySlope": 0.06,
+        "softPityCurve": null,
+        "hardPity": 80,
+        "featuredRate": 0.75,
+        "maxFatePoints": null,
+        "guaranteedNoFiftyFifty": false,
+        "sparkMode": "none",
+        "sparkPity": null,
+        "carriesPityAcrossBanners": true
+      }
+    },
+    {
+      "id": "wuwa",
+      "name": "Wuthering Waves",
+      "developer": "Kuro Games",
+      "currencyName": "Astrite",
+      "ticketName": "Radiant Tide",
+      "pullCost": 160,
+      "copyLabelPrefix": "S",
+      "characterBanner": {
+        "baseRate": 0.008,
+        "softPityStart": 66,
+        "softPitySlope": 0.04,
+        "softPityCurve": [
+          {
+            "fromPull": 66,
+            "slope": 0.04
+          },
+          {
+            "fromPull": 71,
+            "slope": 0.08
+          },
+          {
+            "fromPull": 76,
+            "slope": 0.1
+          }
+        ],
+        "hardPity": 80,
+        "featuredRate": 0.5,
+        "featuredSingleRate": null,
+        "carriesPityAcrossBanners": true,
+        "sparkMode": "none",
+        "sparkPity": null,
+        "hasCapturingRadiance": false,
+        "radianceRule": null,
+        "cashbackRate": 0.09,
+        "cashbackCurrencyName": "Afterglow Coral",
+        "wavebandExchange": {
+          "enabled": true,
+          "coralCost": 360,
+          "avgCoralPerPull": 0.85,
+          "maxExchangesPerBanner": 2,
+          "note": "Up to 2 Resonance Chain Wavebands may be exchanged at 360 Afterglow Coral each (approx. 45 pulls equivalent each) once base Resonator is owned."
+        }
+      },
+      "secondaryBanner": {
+        "bannerLabel": "Featured Weapon Convene (100% Guaranteed)",
+        "baseRate": 0.008,
+        "softPityStart": 66,
+        "softPitySlope": 0.04,
+        "softPityCurve": [
+          {
+            "fromPull": 66,
+            "slope": 0.04
+          },
+          {
+            "fromPull": 71,
+            "slope": 0.08
+          },
+          {
+            "fromPull": 76,
+            "slope": 0.1
+          }
+        ],
+        "hardPity": 80,
+        "featuredRate": 1,
+        "maxFatePoints": null,
+        "guaranteedNoFiftyFifty": true,
+        "sparkMode": "none",
+        "sparkPity": null,
+        "carriesPityAcrossBanners": true
+      }
+    },
+    {
+      "id": "endfield",
+      "name": "Arknights: Endfield",
+      "developer": "Gryphline / Hypergryph",
+      "currencyName": "Oroberyl",
+      "ticketName": "Chartered Headhunting Permit",
+      "pullCost": 500,
+      "copyLabelPrefix": "P",
+      "characterBanner": {
+        "baseRate": 0.008,
+        "softPityStart": 66,
+        "softPitySlope": 0.05,
+        "softPityCurve": null,
+        "hardPity": 80,
+        "featuredRate": 0.5,
+        "featuredSingleRate": null,
+        "carriesPityAcrossBanners": true,
+        "sparkMode": "endfield_120_guarantee",
+        "sparkPity": 120,
+        "hasCapturingRadiance": false,
+        "radianceRule": null,
+        "cashbackRate": 0.05,
+        "cashbackCurrencyName": "Headhunting Quota",
+        "wavebandExchange": null
+      },
+      "secondaryBanner": {
+        "bannerLabel": "Arsenal Exchange Weapon Issue (40 Pity / 80 Featured)",
+        "baseRate": 0.04,
+        "softPityStart": 0,
+        "softPitySlope": 0,
+        "softPityCurve": null,
+        "hardPity": 40,
+        "featuredRate": 0.25,
+        "maxFatePoints": 1,
+        "guaranteedNoFiftyFifty": false,
+        "sparkMode": "none",
+        "sparkPity": null,
+        "carriesPityAcrossBanners": false
+      }
+    },
+    {
+      "id": "umamusume",
+      "name": "Umamusume: Pretty Derby Global",
+      "developer": "Cygames",
+      "currencyName": "Carats",
+      "ticketName": "Scout Ticket",
+      "pullCost": 150,
+      "copyLabelPrefix": "LB",
+      "characterBanner": {
+        "baseRate": 0.03,
+        "softPityStart": 0,
+        "softPitySlope": 0,
+        "softPityCurve": null,
+        "hardPity": 200,
+        "featuredRate": 0.25,
+        "featuredSingleRate": 0.0075,
+        "carriesPityAcrossBanners": false,
+        "sparkMode": "umamusume_spark_exchange",
+        "sparkPity": 200,
+        "hasCapturingRadiance": false,
+        "radianceRule": null,
+        "cashbackRate": 0,
+        "cashbackCurrencyName": "Clovers (No Pull Conversion)",
+        "wavebandExchange": null
+      },
+      "secondaryBanner": {
+        "bannerLabel": "SSR Support Card Scout (200-Pull Spark)",
+        "baseRate": 0.03,
+        "softPityStart": 0,
+        "softPitySlope": 0,
+        "softPityCurve": null,
+        "hardPity": 200,
+        "featuredRate": 0.25,
+        "maxFatePoints": null,
+        "guaranteedNoFiftyFifty": false,
+        "sparkMode": "umamusume_spark_exchange",
+        "sparkPity": 200,
+        "carriesPityAcrossBanners": false
+      }
+    }
+  ]
+}

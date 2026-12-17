@@ -1,0 +1,12 @@
+{
+  "name": "@cleartoolhub/gacha-pity-probability-specs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Machine-readable gacha pity curves, soft-pity slopes, hard caps, and guarantee rules for Genshin Impact, Honkai: Star Rail, ZZZ, Wuthering Waves, Endfield, and Umamusume.",
+  "homepage": "https://gacha.cleartoolhub.com",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  }
+}
