@@ -28,7 +28,7 @@ This repository intentionally stores **only deterministic probability mechanics*
 | Wuthering Waves | character | 160 | 0.8% | 66 / 80 | 50% | Yes | Standard 50/50 guarantee |
 | Wuthering Waves | weapon_or_support | 160 | 0.8% | 66 / 80 | 100% | Yes | 100% Guaranteed Featured (No 50/50) |
 | Arknights: Endfield | character | 500 | 0.8% | 66 / 80 | 50% | Yes | 120-pull spark (endfield_120_guarantee) |
-| Arknights: Endfield | weapon_or_support | 500 | 4% | None / 40 | 25% | No | 1 Fate Point / Featured Guarantee |
+| Arknights: Endfield | weapon_or_support | 500 | 4% | None / 40 | 25% | No | 80-pull spark (endfield_arsenal_80) |
 | Umamusume: Pretty Derby Global | character | 150 | 3% | None / 200 | 25% | No | 200-pull spark (umamusume_spark_exchange) |
 | Umamusume: Pretty Derby Global | weapon_or_support | 150 | 3% | None / 200 | 25% | No | 200-pull spark (umamusume_spark_exchange) |
 

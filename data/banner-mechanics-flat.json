@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "datasetId": "gacha-banner-mechanics-comparison",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "license": "CC-BY-4.0",
   "maintainer": "ClearToolHub",
   "sourceWorkbench": "https://gacha.cleartoolhub.com",
@@ -135,7 +135,7 @@
       "hardPity": 40,
       "featuredRatePct": 25,
       "pityCarries": false,
-      "specialGuarantee": "1 Fate Point / Featured Guarantee"
+      "specialGuarantee": "80-pull spark (endfield_arsenal_80)"
     },
     {
       "id": "umamusume-character",

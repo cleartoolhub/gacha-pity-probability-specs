@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "datasetId": "gacha-pity-probability-mechanics",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "license": "CC-BY-4.0",
   "maintainer": "ClearToolHub",
   "sourceWorkbench": "https://gacha.cleartoolhub.com",
@@ -237,17 +237,17 @@
         "wavebandExchange": null
       },
       "secondaryBanner": {
-        "bannerLabel": "Arsenal Exchange Weapon Issue (40 Pity / 80 Featured)",
+        "bannerLabel": "Arsenal Exchange Weapon Issue (10-Pull Only · 40 Pity / 80 Featured)",
         "baseRate": 0.04,
         "softPityStart": 0,
         "softPitySlope": 0,
         "softPityCurve": null,
         "hardPity": 40,
         "featuredRate": 0.25,
-        "maxFatePoints": 1,
+        "maxFatePoints": null,
         "guaranteedNoFiftyFifty": false,
-        "sparkMode": "none",
-        "sparkPity": null,
+        "sparkMode": "endfield_arsenal_80",
+        "sparkPity": 80,
         "carriesPityAcrossBanners": false
       }
     },
