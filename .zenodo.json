@@ -1,0 +1,40 @@
+{
+  "title": "Gacha Pity Curves, Guarantee Rules & Recurring Income Baselines (6 Major Titles)",
+  "upload_type": "dataset",
+  "description": "Deterministic gacha pity curves, 12 banner rule sets & 43 recurring F2P/pass income baselines across 6 major titles (Genshin, HSR, ZZZ, WuWa, Endfield, Umamusume) in JSON + CSV.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "ClearToolHub Maintainers",
+      "affiliation": "ClearToolHub"
+    }
+  ],
+  "keywords": [
+    "gacha",
+    "probability",
+    "statistics",
+    "monte-carlo",
+    "game-math",
+    "dataset"
+  ],
+  "communities": [
+    {
+      "identifier": "cleartoolhub"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://gacha.cleartoolhub.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cleartoolhub.com",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}

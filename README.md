@@ -1,12 +1,12 @@
-# Gacha Pity Curves & Exact Probability Specifications (6 Major Titles)
+# Gacha Pity Curves, Guarantee Rules & Recurring Income Baselines (6 Major Titles)
 
-Machine-readable, leak-free mathematical rule specifications for **6 major live-service gacha games**: **Genshin Impact**, **Honkai: Star Rail**, **Zenless Zone Zero**, **Wuthering Waves**, **Arknights: Endfield**, and **Umamusume: Pretty Derby Global**.
+Machine-readable, leak-free mathematical rule specifications and **43 permanent recurring F2P/pass currency income baselines** (part of 150 live sources tracked on the web workbench) for **6 major live-service gacha games**: **Genshin Impact**, **Honkai: Star Rail**, **Zenless Zone Zero**, **Wuthering Waves**, **Arknights: Endfield**, and **Umamusume: Pretty Derby Global**.
 
-> **Interactive Multi-Banner Monte Carlo Planner:** Need exact cumulative probability curves across consecutive banners, patch currency budgeting, or multi-copy (C0-C6 / MLB) simulations? Use **[PullForge](https://gacha.cleartoolhub.com)** ([Technical Dossier](https://cleartoolhub.com/workbenches/pullforge/)).
+> **Interactive Multi-Banner Monte Carlo Planner:** Need exact cumulative probability curves across consecutive banners, patch currency budgeting, active redeem codes, or multi-copy (C0-C6 / MLB) simulations? Use **[PullForge](https://gacha.cleartoolhub.com)** ([Technical Dossier](https://cleartoolhub.com/workbenches/pullforge/)).
 
-## Why Static Rules Only (Zero Ephemeral Noise)
+## Why Static Rules & Recurring Baselines Only (Zero Ephemeral Noise)
 
-This repository intentionally stores **only deterministic probability mechanics** (base rates, piecewise soft-pity slopes, hard pity caps, Capturing Radiance counters, 120-pull non-carrying featured guarantees, and 200-pull spark exchange rules). Time-sensitive patch schedules and active redeem codes stay on the live web workbench so this dataset remains evergreen and cleanly verifiable.
+This repository intentionally stores **only deterministic probability mechanics** (base rates, piecewise soft-pity slopes, hard pity caps, Capturing Radiance counters, 120-pull non-carrying featured guarantees, and 200-pull spark exchange rules) alongside **permanent recurring income structures** (daily/weekly/biweekly/monthly resets). Time-sensitive patch events and expiring redeem codes stay on the live web workbench so this dataset remains evergreen and cleanly verifiable.
 
 ## Dataset Inventory
 
@@ -14,6 +14,7 @@ This repository intentionally stores **only deterministic probability mechanics*
 | --- | :---: | :---: | --- |
 | `data/pity-rules.json` | 6 | JSON | Full nested probability state-machine parameters for character & weapon/support banners across all 6 games |
 | `data/banner-mechanics-flat.json` / `.csv` | 12 | JSON + CSV | Side-by-side tabular comparison of pull cost, base rates, soft/hard pity thresholds, pity carry rules, and special guarantees |
+| `data/recurring-income-baselines.json` / `.csv` | 43 | JSON + CSV | Permanent daily, weekly, biweekly, and monthly F2P/endgame/pass currency reward structures across all 6 titles |
 
 ## Side-by-Side Mechanics Comparison
 

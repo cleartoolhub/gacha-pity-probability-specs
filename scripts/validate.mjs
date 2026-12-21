@@ -32,6 +32,18 @@ const FILES = [
       "bannerCategory",
       "hardPity"
     ]
+  },
+  {
+    "json": "data/recurring-income-baselines.json",
+    "csv": "data/recurring-income-baselines.csv",
+    "idField": "id",
+    "minRows": 30,
+    "requiredFields": [
+      "gameId",
+      "name",
+      "recurrence",
+      "requiresTier"
+    ]
   }
 ];
 

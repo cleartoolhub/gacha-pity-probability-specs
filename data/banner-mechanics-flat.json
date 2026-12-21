@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "datasetId": "gacha-banner-mechanics-comparison",
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-21",
   "license": "CC-BY-4.0",
   "maintainer": "ClearToolHub",
   "sourceWorkbench": "https://gacha.cleartoolhub.com",

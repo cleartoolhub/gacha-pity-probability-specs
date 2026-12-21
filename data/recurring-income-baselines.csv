@@ -1,0 +1,44 @@
+id,gameId,gameName,category,name,recurrence,requiresTier,amountCurrency,amountPulls,currencyName,pullCost,confidence,lastVerifiedDate
+genshin-daily-commissions,genshin,Genshin Impact,daily,Daily Commissions,daily,f2p,60,0,Primogems,160,Confirmed,2026-12-17
+genshin-welkin-daily,genshin,Genshin Impact,monthly_pass,Blessing of the Welkin Moon (Daily),daily,monthly,90,0,Primogems,160,Confirmed,2026-12-17
+genshin-welkin-upfront,genshin,Genshin Impact,monthly_pass,Welkin Moon Genesis Crystal Renewal,monthly,monthly,300,0,Primogems,160,Confirmed,2026-12-17
+genshin-imaginarium-theater,genshin,Genshin Impact,endgame,Imaginarium Theater Monthly Reset,monthly,f2p,800,0,Primogems,160,Confirmed,2026-12-17
+genshin-spiral-abyss,genshin,Genshin Impact,endgame,Spiral Abyss Monthly Reset,monthly,f2p,800,0,Primogems,160,Confirmed,2026-12-17
+genshin-stardust-shop,genshin,Genshin Impact,other,Paimon's Bargains Stardust Shop,monthly,f2p,0,5,Primogems,160,Confirmed,2026-12-17
+genshin-hoyolab-checkin,genshin,Genshin Impact,other,HoYoLAB Monthly Daily Check-In,monthly,f2p,60,0,Primogems,160,Confirmed,2026-12-17
+hsr-daily-training,hsr,Honkai: Star Rail,daily,Daily Training,daily,f2p,60,0,Stellar Jade,160,Confirmed,2026-12-17
+hsr-express-pass-daily,hsr,Honkai: Star Rail,monthly_pass,Express Supply Pass (Daily),daily,monthly,90,0,Stellar Jade,160,Confirmed,2026-12-17
+hsr-express-pass-shards,hsr,Honkai: Star Rail,monthly_pass,Express Supply Pass Renewal Shards,monthly,monthly,300,0,Stellar Jade,160,Confirmed,2026-12-17
+hsr-divergent-universe-weekly,hsr,Honkai: Star Rail,endgame,Simulated / Divergent Universe Weekly Points,weekly,f2p,225,0,Stellar Jade,160,Confirmed,2026-12-17
+hsr-rotating-endgame,hsr,Honkai: Star Rail,endgame,MoC / Pure Fiction / Apocalyptic Shadow Rotation,biweekly,f2p,800,0,Stellar Jade,160,Confirmed,2026-12-17
+hsr-embers-shop,hsr,Honkai: Star Rail,other,Embers Exchange Monthly Shop,monthly,f2p,0,5,Stellar Jade,160,Confirmed,2026-12-17
+hsr-hoyolab-checkin,hsr,Honkai: Star Rail,other,HoYoLAB Monthly Daily Check-In,monthly,f2p,60,0,Stellar Jade,160,Confirmed,2026-12-17
+zzz-daily-errands,zzz,Zenless Zone Zero,daily,Daily Errands,daily,f2p,60,0,Polychrome,160,Confirmed,2026-12-17
+zzz-interknot-daily,zzz,Zenless Zone Zero,monthly_pass,Inter-Knot Membership (Daily),daily,monthly,90,0,Polychrome,160,Confirmed,2026-12-17
+zzz-interknot-renewal,zzz,Zenless Zone Zero,monthly_pass,Inter-Knot Membership Renewal Monochromes,monthly,monthly,300,0,Polychrome,160,Confirmed,2026-12-17
+zzz-hollow-zero-weekly,zzz,Zenless Zone Zero,endgame,Hollow Zero Weekly Bounty,weekly,f2p,160,0,Polychrome,160,Confirmed,2026-12-17
+zzz-ridu-weekly,zzz,Zenless Zone Zero,daily,Ridu Weekly Schedule,weekly,f2p,60,0,Polychrome,160,Confirmed,2026-12-17
+zzz-shiyu-defense,zzz,Zenless Zone Zero,endgame,Shiyu Defense Critical Node,biweekly,f2p,720,0,Polychrome,160,Confirmed,2026-12-17
+zzz-deadly-assault,zzz,Zenless Zone Zero,endgame,Deadly Assault Boss Rush,biweekly,f2p,300,0,Polychrome,160,Confirmed,2026-12-17
+zzz-signal-shop,zzz,Zenless Zone Zero,other,Signal Shop Monthly Fading Signal Reset,monthly,f2p,0,5,Polychrome,160,Confirmed,2026-12-17
+zzz-hoyolab-checkin,zzz,Zenless Zone Zero,other,HoYoLAB Monthly Check-In,monthly,f2p,60,0,Polychrome,160,Confirmed,2026-12-17
+wuwa-daily-activity,wuwa,Wuthering Waves,daily,Daily Activity Guidebook,daily,f2p,60,0,Astrite,160,Confirmed,2026-12-17
+wuwa-lunite-daily,wuwa,Wuthering Waves,monthly_pass,Lunite Subscription (Daily),daily,monthly,90,0,Astrite,160,Confirmed,2026-12-17
+wuwa-lunite-renewal,wuwa,Wuthering Waves,monthly_pass,Lunite Subscription Renewal Bonus,monthly,monthly,300,0,Astrite,160,Confirmed,2026-12-17
+wuwa-thousand-gateways-weekly,wuwa,Wuthering Waves,endgame,Fantasies of the Thousand Gateways Weekly,weekly,f2p,160,0,Astrite,160,Confirmed,2026-12-17
+wuwa-endgame-biweekly,wuwa,Wuthering Waves,endgame,Tower of Adversity / Whimpering Wastes Rotation,biweekly,f2p,800,0,Astrite,160,Confirmed,2026-12-17
+endfield-daily-missions,endfield,Arknights: Endfield,daily,Daily Operations (100 Activity),daily,f2p,200,0,Oroberyl,500,Confirmed,2026-12-17
+endfield-monthly-pass-daily,endfield,Arknights: Endfield,monthly_pass,Monthly Pass (Daily Oroberyl),daily,monthly,200,0,Oroberyl,500,Confirmed,2026-12-17
+endfield-monthly-pass-upfront,endfield,Arknights: Endfield,monthly_pass,Monthly Pass Upfront Origeometry (12 -> 900 Oroberyl),monthly,monthly,900,0,Oroberyl,500,Confirmed,2026-12-17
+endfield-weekly-missions,endfield,Arknights: Endfield,endgame,Weekly Operations & Routine Milestones,weekly,f2p,500,0,Oroberyl,500,Confirmed,2026-12-17
+endfield-endgame-biweekly,endfield,Arknights: Endfield,endgame,Umbral Monument / Contingency Endgame Rotation,biweekly,f2p,1500,0,Oroberyl,500,Confirmed,2026-12-17
+endfield-quota-shop-monthly,endfield,Arknights: Endfield,other,Monthly Headhunting Quota Shop Permits,monthly,f2p,0,5,Oroberyl,500,Confirmed,2026-12-17
+uma-daily-missions,umamusume,Umamusume: Pretty Derby Global,daily,Daily Trainer Missions & Daily Login,daily,f2p,75,0,Carats,150,Confirmed,2026-12-17
+uma-daily-carat-pack,umamusume,Umamusume: Pretty Derby Global,monthly_pass,Daily Carat Pack (+50/day),daily,monthly,50,0,Carats,150,Confirmed,2026-12-17
+uma-daily-carat-pack-upfront,umamusume,Umamusume: Pretty Derby Global,monthly_pass,Daily Carat Pack Upfront Paid Carats,monthly,monthly,500,0,Carats,150,Confirmed,2026-12-17
+uma-training-pass-monthly,umamusume,Umamusume: Pretty Derby Global,battle_pass,Training Pass Monthly Carats,monthly,bp,2200,0,Carats,150,Confirmed,2026-12-17
+uma-team-trials-weekly,umamusume,Umamusume: Pretty Derby Global,endgame,Team Trials Weekly Rank Reward,weekly,f2p,375,0,Carats,150,Confirmed,2026-12-17
+uma-club-rank-monthly,umamusume,Umamusume: Pretty Derby Global,endgame,Club Monthly Fan Ranking Rewards,monthly,f2p,2700,0,Carats,150,Confirmed,2026-12-17
+uma-champions-meeting-monthly,umamusume,Umamusume: Pretty Derby Global,endgame,Champions Meeting Monthly PvP Payout,monthly,f2p,2200,0,Carats,150,Confirmed,2026-12-17
+uma-monthly-shop-tickets,umamusume,Umamusume: Pretty Derby Global,other,Monthly Cleat & Event Shop Scout Tickets,monthly,f2p,0,4,Carats,150,Confirmed,2026-12-17
+uma-monthly-maintenance,umamusume,Umamusume: Pretty Derby Global,maintenance,Monthly Update Maintenance & Campaign Mail,monthly,f2p,500,0,Carats,150,Projected,2026-12-17

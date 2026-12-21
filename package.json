@@ -1,9 +1,9 @@
 {
   "name": "@cleartoolhub/gacha-pity-probability-specs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "Machine-readable gacha pity curves, soft-pity slopes, hard caps, and guarantee rules for Genshin Impact, Honkai: Star Rail, ZZZ, Wuthering Waves, Endfield, and Umamusume.",
+  "description": "Deterministic gacha pity curves, 12 banner rule sets & 43 recurring F2P/pass income baselines across 6 major titles (Genshin, HSR, ZZZ, WuWa, Endfield, Umamusume) in JSON + CSV.",
   "homepage": "https://gacha.cleartoolhub.com",
   "license": "CC-BY-4.0",
   "scripts": {
